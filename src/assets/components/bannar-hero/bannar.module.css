@@ -1,0 +1,30 @@
+.section {
+    display: flex;
+    margin-top: 90px;
+    margin-left: 9%;
+    margin-right: 8%;
+    gap: 49px;
+}
+
+
+
+.img{
+   padding-top: 40px;
+   width: 35%;
+   object-fit: cover;
+   height: 70vh;
+   /* border-radius: 20px; */
+}
+.txt{
+   width: 90%;
+}
+
+.h1{
+font-weight: 10px;
+   margin-top: 10px;
+   font-size: 45px;
+   font-family: 'Playfair Display', serif;
+}
+.txt1{
+   font-weight: 90px;
+}

@@ -1,0 +1,41 @@
+.bannar {
+    position: relative;
+    width: 100%;
+}
+
+.imgg {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
+}
+
+.text {
+
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+.bigheading{
+    margin-top: 10px;
+    font-size: 57px;
+}
+.para{
+    margin-top: 10px;
+}
+.btn{
+      /* margin-top: 30px; */
+  padding: 12px 24px;
+  font-size: 13px;
+  background-color: #5F5647;
+  border: none;
+  width: 40%;
+  border-radius: 2px;
+  cursor: pointer;
+    margin-top: 20px;
+    color: white;
+        /* border:  2px solid #5F5647; */
+}

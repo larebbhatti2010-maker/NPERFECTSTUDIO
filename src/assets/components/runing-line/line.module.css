@@ -1,0 +1,17 @@
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #e3cdbb;
+  padding: 14px 0;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+}
+
+.track span {
+  flex-shrink: 0;
+  padding-right: 40px;
+  white-space: nowrap;
+}

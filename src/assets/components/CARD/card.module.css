@@ -1,0 +1,29 @@
+.img {
+
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.imgg{
+    padding-top: 20px;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card1{
+    margin-top: 40px;
+
+    text-align: center;
+    width: 27%;
+    height: 55vh;
+    background-color: #F5F2EB;
+}
+.para{
+    margin-top: 10px;
+    text-align: center;
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
